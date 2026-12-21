@@ -48,8 +48,13 @@ Here are some of my projects:
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aradhana3114&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=79C0FF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Aradhana3114&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=79C0FF&area=true&hide_border=true"
+    width="100%"
+    alt="Aradhana's GitHub Contribution Graph"
+  />
 </p>
+
 
 ---
 
