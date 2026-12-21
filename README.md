@@ -1,15 +1,6 @@
 
 <div align="center">
 
-<!-- WINTER SNOW ANIMATION -->
-<div align="center">
-  <img
-    src="https://gif-avatars.com/img/200x200/avatar-21.gif"
-    width="100%"
-    alt="Falling Snow Animation"
-  />
-</div>
-
 # ❄️ Hello, I'm Aradhana ❄️
 
 ### Student | Aspiring Web Developer
