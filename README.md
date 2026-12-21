@@ -1,79 +1,87 @@
 
-# Hi, I'm Aradhana 👋
+<div align="center">
 
-### Student | Aspiring Developer
+<!-- WINTER SNOW ANIMATION -->
+<img src="YOUR_DIRECT_SNOW_GIF_URL" width="100%" alt="Falling Snow Animation"/>
 
-Welcome to my GitHub profile!  
-I'm a student who is passionate about technology, programming, and creating things through code.
+# ❄️ Hello, I'm Aradhana ❄️
 
----
+### Student | Aspiring Web Developer
 
-## 🌐 About Me
+*Welcome to my little winter wonderland!* 💙
+
+❅ ─────────────── ❅ ─────────────── ❅
+
+</div>
+
+## ❄️ About Me
 
 - 🎓 I'm a student.
 - 💻 Interested in Web Development.
-- 🌱 Currently learning and exploring new technologies.
-- ✨ Love building creative projects and learning new things.
-- 🚀 Always excited to improve my programming skills.
+- 🌨️ Currently learning new technologies.
+- ✨ Love creating and exploring new things.
+- 💙 Always learning, always growing.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧊 Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode" alt="Tech Stack" />
-</p>
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode&theme=dark" />
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aradhana3114&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aradhana3114&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="165" alt="Top Languages" />
-</p>
+</div>
 
 ---
 
-## 🚀 Projects
+## ❄️ GitHub Statistics
 
-Here are some of my projects:
+<div align="center">
 
-- 💻 **My Web Projects** — Personal web development experiments.
-- 📚 **Learning Projects** — Projects created while learning programming.
-- 🌐 **Future Projects** — More exciting projects coming soon!
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aradhana3114&show_icons=true&theme=tokyonight&hide_border=true" />
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aradhana3114&layout=compact&theme=tokyonight&hide_border=true" />
 
-## 📈 Contribution Graph
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Aradhana3114&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=79C0FF&area=true&hide_border=true"
-    width="100%"
-    alt="Aradhana's GitHub Contribution Graph"
-  />
-</p>
-
+</div>
 
 ---
 
-## 🌐 Connect With Me
+## 🏔️ My Projects
 
-<p align="left">
-  <a href="https://github.com/Aradhana3114">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.instagram.com/arazyizhere/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://www.linkedin.com/in/aradhana-miftah-hermawan/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+- ❄️ **Web Development** — Personal web projects.
+- 🧊 **Learning Projects** — Programming experiments.
+- 🌨️ **Future Projects** — Something new is coming!
 
 ---
 
-<p align="center">
-  <i>Thanks for visiting my profile!</i> 💙
-</p>
+## 💌 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Aradhana3114">
+<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/arazyizhere">
+<img src="https://img.shields.io/badge/Instagram-8BA9D8?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/aradhana-miftah-hermawan">
+<img src="https://img.shields.io/badge/LinkedIn-6C91C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+❄️ ─────────────── 💙 ─────────────── ❄️
+
+### Thanks for visiting my profile!
+
+*Keep learning, keep growing.*
+
+☃️ Stay warm and keep coding! ☃️
+
+</div>
